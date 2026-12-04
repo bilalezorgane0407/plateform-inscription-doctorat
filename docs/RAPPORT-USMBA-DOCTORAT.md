@@ -1,9 +1,10 @@
-# Rapport d’analyse et d’amélioration du processus de candidature au doctorat
+# Étude et amélioration du processus de candidature au doctorat
 
-## Étude du portail GCD et proposition d’un parcours dématérialisé pour l’USMBA
+## Analyse du portail GCD et proposition d’un parcours numérique adapté à l’USMBA
 
-**Projet de module — rapport de travail**  
-**Version : 4 décembre 2026**
+**Étudiant : Bilale Zprganr**  
+**Filière : IL-G4**  
+**Rapport de projet — Usabilité et dématérialisation**
 
 ## Résumé
 
@@ -96,99 +97,103 @@ Le prototype met en œuvre plusieurs choix destinés à faciliter l’usage : d�
 
 ### Guide visuel du parcours et des espaces
 
-Les captures ci-dessous proviennent du prototype fourni. Les exemples sont des données de démonstration et ne prouvent pas une connexion réelle à un service institutionnel. Les informations identifiantes ont été masquées. En particulier, l’OCR aide à lire un document, mais ne certifie ni son origine ni son authenticité.
-
-**Capture à compléter :** les images reçues ne montrent pas l’espace spécifique de vérification administrative des pièces. Il faudra ajouter une capture de cette vue pour illustrer l’aperçu d’un document et les actions de validation ou de demande de correction.
+Les captures ci-dessous proviennent du prototype fourni. Les données d’identité et de dossier visibles sur les écrans ont été masquées dans les copies insérées. L’OCR aide à lire un document, mais ne certifie ni son origine ni son authenticité.
 
 #### Catalogue public des sujets
 
-Le catalogue présente les sujets ouverts avec une recherche libre et un filtre par domaine. La capture montre que la consultation est possible en mode visiteur. Le candidat peut explorer les sujets avant de créer un compte et élargir sa recherche sans connaître au préalable le nom exact du laboratoire ou du professeur.
+Le catalogue présente les sujets ouverts avec une recherche libre et un filtre par domaine. La consultation est possible en mode visiteur. Le candidat explore les sujets avant de créer un compte et recherche sans connaître le nom exact d’un laboratoire ou d’un professeur.
 
 ![Catalogue public des sujets](captures-guide/01-catalogue-sujets.png)
 
 #### Fiche détaillée d’un sujet
 
-La fiche rassemble le résumé, le laboratoire, les places disponibles et les prérequis. Les critères sont visibles avant l’ajout au panier ; le candidat peut vérifier si le sujet correspond à son parcours.
+La fiche rassemble le résumé, le laboratoire, les places disponibles et les prérequis. Le candidat vérifie si le sujet correspond à son parcours avant de le sélectionner.
 
 ![Fiche détaillée d’un sujet](captures-guide/02-fiche-sujet.png)
 
 #### Panier de trois sujets
 
-Le panier récapitule trois sujets sélectionnés simultanément et précise qu’ils ne sont pas classés par préférence. Le candidat vérifie ses choix avant de poursuivre ; la règle du panier est rendue explicite.
+Le panier récapitule trois sujets sélectionnés simultanément, sans classement par préférence. Le candidat vérifie ses choix avant de poursuivre.
 
 ![Panier de trois sujets](captures-guide/03-panier-trois-sujets.png)
 
 #### Création du compte candidat
 
-Le formulaire présente les informations demandées au candidat et rappelle que le panier est conservé lors de la création du compte. La création du compte intervient après la sélection des sujets. La capture est un écran de démonstration : aucune donnée réelle n’est à saisir.
+Le formulaire présente les informations demandées et rappelle que le panier est conservé. La création du compte intervient après la sélection des sujets. Il s’agit d’un écran de démonstration.
 
 ![Création du compte candidat](captures-guide/04-creation-compte-candidat.png)
 
 #### Profil et parcours académique
 
-L’étape de profil distingue les parcours LMD, ingénieur et diplôme étranger, puis demande les informations d’études correspondantes. La checklist peut être adaptée au profil déclaré. L’identité affichée dans l’en-tête a été masquée dans cette copie.
+L’étape distingue les parcours LMD, ingénieur et diplôme étranger, puis demande les informations correspondantes. La liste des pièces peut être adaptée au parcours déclaré. L’identité dans l’en-tête a été masquée.
 
 ![Profil et parcours académique](captures-guide/05-profil-parcours-academique.png)
 
 #### Checklist personnalisée des pièces
 
-La checklist affiche les pièces attendues, leur caractère obligatoire et les options de dépôt ou d’aide OCR. Une liste structurée permet au candidat de voir ce qui manque et d’agir pièce par pièce. L’identité de démonstration a été masquée.
+La checklist affiche les pièces attendues, leur caractère obligatoire et les options de dépôt ou d’aide OCR. Le candidat voit ce qui manque et agit pièce par pièce. L’identité de démonstration a été masquée.
 
 ![Checklist personnalisée des pièces](captures-guide/06-checklist-pieces.png)
 
 #### Lecture OCR assistée
 
-La fenêtre présente un texte reconnu par OCR et un indicateur de confiance. L’interface rappelle que cette lecture ne prouve pas l’authenticité du document. Le candidat ou le vérificateur peut relire le résultat et corriger les erreurs avant de l’enregistrer. Le texte OCR contenant des données a été masqué.
+La fenêtre présente un texte reconnu et un indicateur de confiance. L’écran précise que l’OCR ne prouve pas l’authenticité. Le texte peut être relu et corrigé avant enregistrement ; les données OCR ont été masquées.
 
 ![Lecture OCR assistée](captures-guide/07-lecture-ocr.png)
 
 #### États de vérification d’une pièce
 
-Après le dépôt, l’interface distingue notamment le texte extrait, la confirmation du candidat, la vérification de l’émetteur et l’examen humain. Le suivi par état rend visibles les contrôles restant à effectuer. Les identifiants et les valeurs OCR ont été masqués.
+Après le dépôt, l’interface distingue le texte OCR, la confirmation du candidat, la vérification de l’émetteur et l’examen humain. Le candidat voit les contrôles qui restent à effectuer ; les données identifiantes ont été masquées.
 
 ![États de vérification d’une pièce](captures-guide/08-etats-verification-piece.png)
 
+#### Contrôle administratif des pièces
+
+L’agent ouvre un dossier, examine l’aperçu du document et peut valider, demander une correction ou transmettre pour examen complémentaire. Cette vue montre le rôle du contrôle humain. L’identité, les numéros et l’image de la pièce ont été masqués.
+
+![Contrôle administratif des pièces](captures-guide/09-controle-administratif.png)
+
 #### Aide à l’adéquation aux critères
 
-L’écran compare le profil déclaré et les critères publiés pour chacun des sujets sélectionnés. Il indique les informations manquantes sans rejeter automatiquement la candidature. Le diagnostic aide à compléter le dossier tout en laissant les décisions d’équivalence et d’admissibilité à un examen humain. L’identité a été masquée.
+L’écran compare le profil déclaré et les critères publiés pour les sujets. Il indique les informations manquantes sans rejet automatique. Le diagnostic aide à compléter le dossier, sans remplacer la décision humaine.
 
-![Aide à l’adéquation aux critères](captures-guide/09-aide-adequation.png)
+![Aide à l’adéquation aux critères](captures-guide/10-aide-adequation.png)
 
 #### Récépissé numérique de dépôt
 
-Le récépissé récapitule le dépôt et les sujets choisis. Cette capture illustre la preuve de dépôt présentée par le prototype. Un accusé visible facilite le suivi par le candidat. Les données d’identité, numéros de dossier et code QR ont été masqués.
+Le récépissé récapitule le dépôt et les sujets choisis. Les données personnelles et le code QR ont été masqués. Un accusé visible facilite le suivi de la candidature.
 
-![Récépissé numérique de dépôt](captures-guide/10-recu-depot.png)
+![Récépissé numérique de dépôt](captures-guide/11-recu-depot.png)
 
 #### Suivi de la candidature
 
-La page de suivi affiche l’étape en cours, la prochaine action attendue et la chronologie d’instruction. Le candidat comprend qui doit intervenir ensuite et peut suivre l’avancement sans se déplacer pour demander une mise à jour. Les données du candidat ont été retirées par recadrage.
+La page affiche l’étape en cours, la prochaine action et la chronologie d’instruction. Le candidat comprend qui doit agir et peut suivre l’avancement.
 
-![Suivi de la candidature](captures-guide/11-suivi-candidature.png)
+![Suivi de la candidature](captures-guide/12-suivi-candidature.png)
 
 #### Espace de l’encadrant
 
-L’encadrant consulte les candidatures liées à son sujet, formule un avis et peut ajouter une appréciation scientifique. L’action et la responsabilité du rôle sont visibles dans son espace. Les identifiants des dossiers ont été masqués.
+L’encadrant consulte les candidatures liées à son sujet et formule un avis scientifique motivé. L’action et la responsabilité du rôle sont visibles ; les identifiants sont masqués.
 
-![Espace de l’encadrant](captures-guide/12-espace-encadrant.png)
+![Espace de l’encadrant](captures-guide/13-espace-encadrant.png)
 
 #### Espace du laboratoire
 
-Le laboratoire examine la capacité d’accueil pour chaque sujet et peut confirmer une place, déclarer une indisponibilité ou demander un complément. La décision est prise sujet par sujet ; un refus sur un sujet ne bloque pas nécessairement les autres choix du candidat. Les identifiants ont été masqués.
+Le laboratoire examine la capacité d’accueil sujet par sujet et peut confirmer une place, déclarer une indisponibilité ou demander un complément. Une décision sur un sujet n’empêche pas nécessairement l’examen des autres choix.
 
-![Espace du laboratoire](captures-guide/13-espace-laboratoire.png)
+![Espace du laboratoire](captures-guide/14-espace-laboratoire.png)
 
 #### Espace du CEDoc
 
-Le CEDoc prépare les entretiens d’admissibilité en choisissant une date, une heure et un lieu, puis peut notifier le candidat. Les champs guidés limitent les erreurs de saisie et rendent l’état de convocation visible. Les identifiants ont été masqués.
+Le CEDoc prépare un entretien en choisissant une date, une heure et un lieu, puis peut notifier le candidat. Les champs guidés limitent les erreurs et l’état de convocation est visible.
 
-![Espace du CEDoc](captures-guide/14-espace-cedoc.png)
+![Espace du CEDoc](captures-guide/15-espace-cedoc.png)
 
 #### Tableau de bord administratif
 
-Le tableau de bord montre des indicateurs de traitement et les règles de campagne configurables. Il peut aider les responsables à repérer les dossiers en attente et à suivre la charge. Les chiffres visibles sont ceux d’une démonstration et ne constituent pas des résultats mesurés.
+Le tableau de bord présente des indicateurs et les règles de campagne configurables. Les valeurs sont celles d’une démonstration et ne constituent pas des résultats mesurés.
 
-![Tableau de bord administratif](captures-guide/15-tableau-de-bord-administration.png)
+![Tableau de bord administratif](captures-guide/16-tableau-de-bord-administration.png)
 ## 7. Processus métier et processus applicatif
 
 ### UML 1 — Activité métier conceptuelle
@@ -290,29 +295,11 @@ end note
 
 Les types TypeScript `CandidateProfile`, `Topic`, `Application`, `CandidateDocument`, `AuditHistoryEntry` et `UserRole` représentent une partie de ces concepts. Les comptes d’essai et l’état du prototype sont enregistrés dans le navigateur ; les fichiers utilisent IndexedDB. Le code de démonstration ne fournit pas une base centralisée, des droits serveur, une authentification institutionnelle ni une piste d’audit inviolable. Le diagramme applicatif décrit ce qui existe, tandis que le modèle conceptuel représente les données métier attendues.
 
-## 8. Justification et conditions d’intégration dans le processus réel
-
-Le prototype justifie une étude d’intégration parce qu’il relie la consultation, le dépôt, la vérification et le suivi dans un même parcours compréhensible. Il peut servir de base de discussion avec les candidats, les services de scolarité, les directeurs, les laboratoires et les CEDoc. Il ne peut pas être raccordé tel quel à une procédure réelle.
-
-Avant un pilote institutionnel, il faudrait au minimum :
-
-- Faire valider par les autorités compétentes les règles d’éligibilité, les pièces requises par parcours, les décisions et le calendrier.
-- Remplacer les comptes de démonstration par une authentification sécurisée et des rôles/périmètres gérés côté serveur.
-- Remplacer le stockage navigateur par un stockage institutionnel sécurisé, avec contrôle d’accès, chiffrement, sauvegarde, durée de conservation et journalisation.
-- Définir les interfaces avec les systèmes existants (identité, scolarité, dépôt de documents, courriel) et éviter les doubles saisies.
-- Encadrer l’usage de l’OCR : données minimales, accès restreint, durée de conservation, contrôle humain, mesure des erreurs sur documents anonymisés.
-- Tester l’accessibilité, la langue, les téléphones, les faibles débits et les besoins d’accompagnement.
-- Réaliser un pilote limité, suivre les indicateurs, corriger les blocages, puis décider de l’élargissement.
-
-### Indicateurs proposés pour le pilote
-
-Ces indicateurs sont à mesurer ; aucune valeur n’est affirmée dans le présent rapport : taux de réussite des tâches sans aide, temps par étape, taux d’abandon, pièces rejetées au premier contrôle, nombre d’allers-retours de correction, délai entre réception et décision, qualité de lecture OCR par type de document et satisfaction des différents acteurs.
-
-## 9. Conclusion
+## Conclusion
 
 La difficulté étudiée ne porte pas uniquement sur la présence d’un formulaire en ligne. Elle concerne l’enchaînement complet des tâches, la compréhension des exigences, la circulation des pièces et la visibilité des décisions. Le prototype apporte une réponse de conception en laissant consulter les sujets avant le compte, en guidant le choix et le dépôt, en séparant les espaces d’acteurs et en offrant l’OCR comme aide de lecture.
 
-La démonstration confirme la faisabilité d’un parcours plus lisible à tester ; elle ne démontre pas encore une baisse des délais, l’authenticité des documents ou la conformité d’un déploiement réel. La remise finale doit donc joindre les captures d’écran demandées, des tests utilisateurs documentés, les diagrammes UML exportés et les validations des responsables métier.
+La démonstration confirme la faisabilité d’un parcours plus lisible à tester ; elle ne démontre pas encore une baisse des délais, l’authenticité des documents ou la conformité d’un déploiement réel. Le rapport présente les captures d’écran du parcours et les diagrammes UML. Des essais avec des utilisateurs restent nécessaires pour mesurer l’effet des choix d’interface sur les délais, les erreurs et l’autonomie des candidats.
 
 ## Références de travail
 
