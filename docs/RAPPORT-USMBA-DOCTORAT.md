@@ -94,20 +94,101 @@ Pour chaque fonctionnalité, la question reste : **« Que résout cette tâche e
 
 Le prototype met en œuvre plusieurs choix destinés à faciliter l’usage : démarrage visiteur, filtres, panier visible, étapes de candidature, listes de pièces adaptées au parcours, aperçus des fichiers, erreurs formulées en langage simple, statut par document et espaces séparés. Ces choix doivent être évalués auprès d’étudiants ayant différents niveaux de maîtrise numérique, notamment sur téléphone et petit écran.
 
-### Parcours illustré à documenter
+### Guide visuel du parcours et des espaces
 
-Le rapport final doit comporter les captures réelles suivantes, accompagnées d’une phrase qui explique le but de l’écran et l’action à vérifier. Les captures doivent provenir de la version testée et masquer toute donnée personnelle :
+Les captures ci-dessous proviennent du prototype fourni. Les exemples sont des données de démonstration et ne prouvent pas une connexion réelle à un service institutionnel. Les informations identifiantes ont été masquées. En particulier, l’OCR aide à lire un document, mais ne certifie ni son origine ni son authenticité.
 
-1. **Accueil visiteur et catalogue** — montrer que les sujets sont consultables sans compte.
-2. **Recherche et fiche de sujet** — expliquer les critères et les détails disponibles.
-3. **Panier de trois sujets** — montrer la règle de sélection simultanée et le passage à la création de compte.
-4. **Formulaire du candidat** — montrer le choix du parcours LMD, ingénieur ou diplôme étranger et la liste de pièces adaptée.
-5. **Dépôt de document et OCR** — montrer le fichier original, le texte extrait et la nécessité de vérifier manuellement.
-6. **Contrôle de scolarité** — montrer la liste des pièces, l’aperçu et les actions de validation/correction.
-7. **Espaces encadrant, laboratoire et CEDoc** — montrer une action de chaque rôle et son résultat visible.
+**Capture à compléter :** les images reçues ne montrent pas l’espace spécifique de vérification administrative des pièces. Il faudra ajouter une capture de cette vue pour illustrer l’aperçu d’un document et les actions de validation ou de demande de correction.
 
-**Emplacements pour les captures :** les images ne sont pas intégrées dans cette version du rapport. Les fichiers de captures ne sont pas disponibles dans le dossier de travail actuel. Les insérer après les tests, avec des données fictives ou anonymisées, avant la remise finale.
+#### Catalogue public des sujets
 
+Le catalogue présente les sujets ouverts avec une recherche libre et un filtre par domaine. La capture montre que la consultation est possible en mode visiteur. Le candidat peut explorer les sujets avant de créer un compte et élargir sa recherche sans connaître au préalable le nom exact du laboratoire ou du professeur.
+
+![Catalogue public des sujets](captures-guide/01-catalogue-sujets.png)
+
+#### Fiche détaillée d’un sujet
+
+La fiche rassemble le résumé, le laboratoire, les places disponibles et les prérequis. Les critères sont visibles avant l’ajout au panier ; le candidat peut vérifier si le sujet correspond à son parcours.
+
+![Fiche détaillée d’un sujet](captures-guide/02-fiche-sujet.png)
+
+#### Panier de trois sujets
+
+Le panier récapitule trois sujets sélectionnés simultanément et précise qu’ils ne sont pas classés par préférence. Le candidat vérifie ses choix avant de poursuivre ; la règle du panier est rendue explicite.
+
+![Panier de trois sujets](captures-guide/03-panier-trois-sujets.png)
+
+#### Création du compte candidat
+
+Le formulaire présente les informations demandées au candidat et rappelle que le panier est conservé lors de la création du compte. La création du compte intervient après la sélection des sujets. La capture est un écran de démonstration : aucune donnée réelle n’est à saisir.
+
+![Création du compte candidat](captures-guide/04-creation-compte-candidat.png)
+
+#### Profil et parcours académique
+
+L’étape de profil distingue les parcours LMD, ingénieur et diplôme étranger, puis demande les informations d’études correspondantes. La checklist peut être adaptée au profil déclaré. L’identité affichée dans l’en-tête a été masquée dans cette copie.
+
+![Profil et parcours académique](captures-guide/05-profil-parcours-academique.png)
+
+#### Checklist personnalisée des pièces
+
+La checklist affiche les pièces attendues, leur caractère obligatoire et les options de dépôt ou d’aide OCR. Une liste structurée permet au candidat de voir ce qui manque et d’agir pièce par pièce. L’identité de démonstration a été masquée.
+
+![Checklist personnalisée des pièces](captures-guide/06-checklist-pieces.png)
+
+#### Lecture OCR assistée
+
+La fenêtre présente un texte reconnu par OCR et un indicateur de confiance. L’interface rappelle que cette lecture ne prouve pas l’authenticité du document. Le candidat ou le vérificateur peut relire le résultat et corriger les erreurs avant de l’enregistrer. Le texte OCR contenant des données a été masqué.
+
+![Lecture OCR assistée](captures-guide/07-lecture-ocr.png)
+
+#### États de vérification d’une pièce
+
+Après le dépôt, l’interface distingue notamment le texte extrait, la confirmation du candidat, la vérification de l’émetteur et l’examen humain. Le suivi par état rend visibles les contrôles restant à effectuer. Les identifiants et les valeurs OCR ont été masqués.
+
+![États de vérification d’une pièce](captures-guide/08-etats-verification-piece.png)
+
+#### Aide à l’adéquation aux critères
+
+L’écran compare le profil déclaré et les critères publiés pour chacun des sujets sélectionnés. Il indique les informations manquantes sans rejeter automatiquement la candidature. Le diagnostic aide à compléter le dossier tout en laissant les décisions d’équivalence et d’admissibilité à un examen humain. L’identité a été masquée.
+
+![Aide à l’adéquation aux critères](captures-guide/09-aide-adequation.png)
+
+#### Récépissé numérique de dépôt
+
+Le récépissé récapitule le dépôt et les sujets choisis. Cette capture illustre la preuve de dépôt présentée par le prototype. Un accusé visible facilite le suivi par le candidat. Les données d’identité, numéros de dossier et code QR ont été masqués.
+
+![Récépissé numérique de dépôt](captures-guide/10-recu-depot.png)
+
+#### Suivi de la candidature
+
+La page de suivi affiche l’étape en cours, la prochaine action attendue et la chronologie d’instruction. Le candidat comprend qui doit intervenir ensuite et peut suivre l’avancement sans se déplacer pour demander une mise à jour. Les données du candidat ont été retirées par recadrage.
+
+![Suivi de la candidature](captures-guide/11-suivi-candidature.png)
+
+#### Espace de l’encadrant
+
+L’encadrant consulte les candidatures liées à son sujet, formule un avis et peut ajouter une appréciation scientifique. L’action et la responsabilité du rôle sont visibles dans son espace. Les identifiants des dossiers ont été masqués.
+
+![Espace de l’encadrant](captures-guide/12-espace-encadrant.png)
+
+#### Espace du laboratoire
+
+Le laboratoire examine la capacité d’accueil pour chaque sujet et peut confirmer une place, déclarer une indisponibilité ou demander un complément. La décision est prise sujet par sujet ; un refus sur un sujet ne bloque pas nécessairement les autres choix du candidat. Les identifiants ont été masqués.
+
+![Espace du laboratoire](captures-guide/13-espace-laboratoire.png)
+
+#### Espace du CEDoc
+
+Le CEDoc prépare les entretiens d’admissibilité en choisissant une date, une heure et un lieu, puis peut notifier le candidat. Les champs guidés limitent les erreurs de saisie et rendent l’état de convocation visible. Les identifiants ont été masqués.
+
+![Espace du CEDoc](captures-guide/14-espace-cedoc.png)
+
+#### Tableau de bord administratif
+
+Le tableau de bord montre des indicateurs de traitement et les règles de campagne configurables. Il peut aider les responsables à repérer les dossiers en attente et à suivre la charge. Les chiffres visibles sont ceux d’une démonstration et ne constituent pas des résultats mesurés.
+
+![Tableau de bord administratif](captures-guide/15-tableau-de-bord-administration.png)
 ## 7. Processus métier et processus applicatif
 
 ### UML 1 — Activité métier conceptuelle
